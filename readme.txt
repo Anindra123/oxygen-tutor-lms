@@ -96,10 +96,10 @@ Oxygen Tutor LMS enables you to use any third-party plugins without facing any c
 
 = 4.0.1 - 14 December, 2026 =
 
-* Update: Updated the Oxygen Builder Dashboard and Login page templates with the latest designs.
-* Fix: Fixed Tutor LMS login fields displaying issue when the Dashboard page is edited with Oxygen Builder.
-* Fix: Fixed the Oxygen Builder Dashboard page component being overridden by the Tutor LMS Dashboard template.
-* Fix: Fixed the Tutor LMS Checkout and Cart page visibility issue when another monetization option is selected.
+* Improvement: Updated Dashboard and Login page templates for Oxygen Builder.
+* Fix: Incorrect display of Tutor LMS login fields when editing the Dashboard page with Oxygen Builder.
+* Fix: Oxygen Builder Dashboard component being overridden by the Tutor LMS Dashboard template.
+* Fix: Incorrect visibility of Tutor LMS Checkout and Cart pages when a different monetization option is selected.
 
 = 4.0.0 - 24 November, 2026 =
 
