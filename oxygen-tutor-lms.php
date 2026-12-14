@@ -7,7 +7,7 @@
  * Version: 4.0.1
  * Author URI: http://themeum.com
  * Requires at least: 5.3
- * Tested up to: 7.1.5
+ * Tested up to: 7.2
  * License: GPLv2 or later
  * Text Domain: oxygen-tutor-lms
  *
