@@ -94,7 +94,7 @@ Oxygen Tutor LMS enables you to use any third-party plugins without facing any c
 
 == Changelog ==
 
-= 4.0.1 - 14 December, 2026 =
+= 4.0.1 - 15 December, 2026 =
 
 * Improvement: Updated Dashboard and Login page templates for Oxygen Builder.
 * Fix: Incorrect display of Tutor LMS login fields when editing the Dashboard page with Oxygen Builder.
