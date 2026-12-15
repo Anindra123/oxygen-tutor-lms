@@ -32,6 +32,7 @@ gulp.task("copy", function () {
 			"!./**/*.zip",
 			"!.github",
 			"!./gulpfile.js",
+			"!phpcs.xml.dist",
 			"!./readme.md",
 			"!./README.md",
 			"!.DS_Store",
